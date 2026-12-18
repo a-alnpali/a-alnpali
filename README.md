@@ -1,22 +1,17 @@
 # 👨‍💻 Hi, I'm a-alnpali
 
-### Full-Stack .NET Developer | Backend Engineering Enthusiast
+Full-Stack Developer | Cybersecurity 
 
-Building scalable, maintainable, and secure software solutions.
-
+Building Web Applications • Exploring Security • Engineering Solutions
 ---
 
 ## 💫 About Me
-
-I'm a Computer Science student passionate about software engineering and building real-world applications.
-
-- 🔭 Currently working on **ASP.NET Core & Clean Architecture** projects.
-- 🌱 Learning **Entity Framework Core, RESTful APIs, React, and SQL Server**.
-- 🏗️ Interested in **Software Architecture, Design Patterns, and Backend Engineering**.
-- 🔐 Exploring **Cybersecurity, Web Penetration Testing, and Application Security**.
-- 💡 Focused on writing clean code and turning theoretical knowledge into practical solutions.
-
----
+I'm a Full-Stack Developer passionate about building scalable web applications and exploring cybersecurity.
+- 💻 Full-Stack Development with ASP.NET Core and React.
+- 🏗️ Interested in Clean Architecture and Software Design.
+- 🔐 Currently focusing on Penetration Testing.
+- 🌐 Exploring Web Application Security and Vulnerability Assessment.
+- 🚀 Passionate about continuous learning and practical projects.
 
 ## 🛠️ Tech Stack
 
